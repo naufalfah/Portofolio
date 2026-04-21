@@ -1,0 +1,312 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+      font-family: 'Poppins', sans-serif;
+      background-color: rgb(0, 0, 0);
+      overflow-x: hidden;
+      color: white;
+      font-family: 'Poppins', sans-serif;
+    }
+
+body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image:
+    linear-gradient(rgba(59,130,246,0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(59,130,246,0.04) 1px, transparent 1px);
+    background-size: 40px 40px;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.banner {
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 1)), url('../dist/assets/img/bgmenu.jpg') no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.bg-blue {
+    background-color: rgba(4, 4, 58, 0.5);
+}
+
+.glow {
+    box-shadow: 0 0 10px rgba(51, 28, 134, 0.5);
+    color: white;
+}
+
+.glow-2 {
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+    color: white;
+}
+
+.btn-outline-primary:hover {
+    background-color: rgba(111, 111, 202, 0.274);
+}
+
+.btn-outline-primary:active {
+    background-color: rgba(111, 111, 202, 0.274);
+}
+
+#menu {
+    animation: fadeSlideOut 0.4s ease both;
+}
+
+@keyframes fadeSlideOut {
+    0% {
+        opacity: 0;
+        transform: translateY(-40px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#menu .hovered {
+    opacity: 0;
+    animation: fadeSlideOut 0.4s ease forwards;
+}
+
+#menu .hovered:nth-child(1) {
+    animation-delay: 0.05s;
+}
+#menu .hovered:nth-child(2) {
+    animation-delay: 0.15s;
+}
+#menu .hovered:nth-child(3) {
+    animation-delay: 0.25s;
+}
+
+
+.filter-btn {
+    transition: 
+        background-color 0.25s ease,
+        color 0.25s ease,
+        transform 0.15s ease,
+        box-shadow 0.25s ease;
+}
+
+.filter-btn:active {
+    transform: scale(0.95);
+}
+.filter-btn:active {
+    box-shadow: 0 4px 14px rgba(255, 193, 7, 0.45);
+}
+
+.small {
+    font-size: small;
+}
+
+
+@keyframes fadeSlideIn {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#Naufal {
+    animation: fadeSlideIn 0.4s ease both;
+}
+
+#Naufal .hovered {
+    opacity: 0;
+    animation: fadeSlideIn 0.4s ease forwards;
+}
+
+#Naufal .hovered:nth-child(1) {
+    animation-delay: 0.05s;
+}
+#Naufal .hovered:nth-child(2) {
+    animation-delay: 0.15s;
+}
+
+#Satria {
+    animation: fadeSlideIn 0.4s ease both;
+}
+
+#Satria .hovered {
+    opacity: 0;
+    animation: fadeSlideIn 0.4s ease forwards;
+}
+
+#Satria .hovered:nth-child(1) {
+    animation-delay: 0.05s;
+}
+#Satria .hovered:nth-child(2) {
+    animation-delay: 0.15s;
+}
+
+#Fadhil {
+    animation: fadeSlideIn 0.4s ease both;
+}
+
+#Fadhil .hovered {
+    opacity: 0;
+    animation: fadeSlideIn 0.4s ease forwards;
+}
+
+#Fadhil .hovered:nth-child(1) {
+    animation-delay: 0.05s;
+}
+#Fadhil .hovered:nth-child(2) {
+    animation-delay: 0.15s;
+}
+
+.py-6 {
+    padding-block: 6.5rem;
+}
+
+#about .card,
+#about2 .card,
+#about3 .card {
+    background-color: rgba(16, 16, 129, 0.247);
+    color: white;
+}
+
+.custom-progress {
+    height: 8px;
+    border-radius: 10px;
+    background-color: rgba(255, 255, 255, 0.1) !important; /* Latar belakang transparan gelap */
+    overflow: visible; /* Agar efek glow tidak terpotong */
+}
+
+/* Gradasi warna dari Biru ke Ungu sesuai navigasi kamu */
+.custom-gradient {
+    background: linear-gradient(90deg, #00d2ff 0%, #6f42c1 100%);
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(111, 66, 193, 0.5); /* Efek glow halus */
+    transition: width 1.5s ease-in-out;
+}
+
+/* Label teks skill */
+.skills-section p {
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+#skill .card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    background-color: rgba(11, 11, 82, 0.247);
+    border-radius: 20px;
+    height: auto;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+#projek .card {
+    background-color: rgba(11, 11, 82, 0.247);
+    border-radius: 15px;
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    cursor: pointer;
+}
+
+#projek .hover:hover {
+    box-shadow: 0 0 100px rgba(51, 28, 134, 0.5);
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease-out;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.custom-progress .progress-bar {
+  width: 0% !important; 
+  transition: width 1.5s ease-in-out;
+}
+
+.custom-progress .progress-bar.animate {
+  width: var(--target-width) !important;
+}
+
+#hasil {
+    display: none;
+}
+
+#kontak .card, #kontak2 .card, #kontak3 .card {
+    border-radius: 25px;
+    background: rgba(15, 19, 85, 0.4); /* Transparansi agar menyatu dengan background */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: white;
+    padding: 20px;
+}
+
+#kontak .form-control, #kontak2 .form-control, #kontak3 .form-control {
+    background-color: rgba(255, 255, 255, 0.05); /* Gelap transparan */
+    border: 1px solid rgba(151, 132, 185, 0.3);
+    color: white;
+    border-radius: 12px;
+    padding: 12px 15px;
+    transition: all 0.3s ease;
+}
+
+#kontak .form-control::placeholder, 
+#kontak2 .form-control::placeholder,
+#kontak3 .form-control::placeholder {
+    color: rgba(255, 255, 255, 0.4);
+}
+
+#kontak .form-control:focus,
+#kontak2 .form-control:focus,
+#kontak3 .form-control:focus {
+    background-color: rgba(28, 9, 63, 0.7);
+    border-color: #9784b9;
+    box-shadow: 0 0 10px rgba(151, 132, 185, 0.4);
+    color: white;
+    outline: none;
+}
+
+#kontak .btn-primary,
+#kontak2 .btn-primary,
+#kontak3 .btn-primary {
+    background: linear-gradient(45deg, #4b0082, #6a0dad);
+    border: none;
+    border-radius: 12px;
+    padding: 12px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#kontak .btn-primary:hover,
+#kontak2 .btn-primary:hover,
+#kontak3 .btn-primary:hover {
+    background: linear-gradient(45deg, #6a0dad, #8e2de2);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(106, 13, 173, 0.4);
+}
+
+.success {
+    background-color: rgba(40, 167, 69, 0.2);
+    border: 1px solid #28a745;
+    color: #9ef0b0;
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+#kontak .hover:hover,
+#kontak2 .hover:hover,
+#kontak3 .hover:hover {
+    box-shadow: 0 0 100px rgba(51, 28, 134, 0.5);
+    transform: scale(0.95);
+}
